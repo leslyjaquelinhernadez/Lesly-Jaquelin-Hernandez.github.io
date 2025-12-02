@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" type="text/css" href="Sucursales.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sucursales Cafetería Jaqui</title>
+</head>
+<body>
+    <center>
+    <h1>Selecciona una Sucursal</h1>
+    <div class="sucursal">
+        <select id="sucursalSelect" onchange="mostrarDireccion()">
+            <option value="">-- Seleccionar Sucursal --</option>
+            <option value="Centro">Sucursal Centro</option>
+            <option value="Norte">Sucursal Norte</option>
+           
+        </select>
+        <p id="direccion"></p>
+    </div>
+
+    <script>
+        function mostrarDireccion() {
+            const select = document.getElementById('sucursalSelect');
+            const direccion = document.getElementById('direccion');
+
+            if (select.value === "Centro") {
+                direccion.textContent = "Calle Principal 123, Ciudad.";
+            } else if (select.value === "Norte") {
+                direccion.textContent = "Avenida del Norte 456, Ciudad.";
+            } else {
+                direccion.textContent = "";
+            }
+        }
+    </script>
+     <a href="Pago.html" class="b2">Añadir al tiket</button>
+    </center>
+
+</body>
+</html>

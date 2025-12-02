@@ -1,0 +1,21 @@
+#enc{
+    background-color: brown;
+    border-radius:20px;
+    width:1320px;
+    height:180px;
+    font-size:30px;
+}
+#uno{
+    padding-left:520px;
+    color:white;
+}
+#linea{
+    margin-top:-50px;
+    margin-left:430px;
+    color:white;
+}
+#imjcuatro{
+    margin-left:900px;
+    margin-top:-450px;
+    width:300px;
+}
